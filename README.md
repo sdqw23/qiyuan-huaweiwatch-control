@@ -3,6 +3,8 @@
 在 **华为轻量穿戴手表（Lite Wearable，HarmonyOS，如 HUAWEI WATCH FIT 4 / Smart Movement S1）** 上，通过 **Wear Engine P2P 蓝牙直连** 控制汽车的纯本地方案：不经过 Wi-Fi / 局域网 / 云端，手机端（Android）与手表端直接点对点收发消息。
 
 > 非官方项目，与华为、长安启源及任何车企无关；仅供个人学习与自用，车控操作风险自负。
+>
+> 📮 **想直接借用我的测试包（不用自己申请 Wear Engine 审核）**：发邮件到 **2310578821 # qq.com**（把 # 换成 @ 就是邮箱，中间不要留空格），标题注明「腕上车控试用」，正文附上你手表的 UDID（获取方法见 [docs/distribute-to-friends.md](docs/distribute-to-friends.md)），我把设备加进调试 Profile 白名单后重签 HAP，连同手机 APK 一起发你。名额有限（每个华为账号每年最多 100 台设备），仅限个人自用、可信的朋友，感谢理解。
 
 ![手表界面](docs/images/watch-ui.jpg)
 
@@ -65,6 +67,12 @@ qiyuan-watch-control/
 ├─ LICENSE                        # MIT（watch 部分）；phone/ 上游为 Apache-2.0
 └─ README.md
 ```
+
+## 联系与借用测试
+
+- 作者邮箱：**2310578821 # qq.com**（把 # 换成 @ 就是邮箱，中间不要留空格）（GitHub 账号 [sdqw23](https://github.com/sdqw23)）
+- 想试用但不想自己走华为开发者认证 + Wear Engine 审核的，把**手表 UDID** 发到上面的邮箱，我加白名单重签后把 APK + HAP 发给你；具体要提供什么、怎么拿 UDID 见 [docs/distribute-to-friends.md](docs/distribute-to-friends.md)。
+- 发现 bug、想加车型车图、或想一起改进，也欢迎直接发邮件或提 Issue。
 
 ## 你需要自己准备的东西
 
