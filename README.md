@@ -54,6 +54,7 @@ qiyuan-watch-control/
 ├─ phone/README.md                # 手机端说明（基于 pocket-car-control 的 Apache-2.0 fork）
 ├─ docs/
 │  ├─ setup-huawei-agc.md         # 华为开发者平台配置、证书申请、指纹计算、过期重签
+│  ├─ distribute-to-friends.md    # 分发给朋友（免对方 WE 审核）：UDID 白名单 + 重签 HAP
 │  ├─ we-p2p-notes.md             # 协议细节与踩坑记录
 │  └─ images/
 ├─ tools/
@@ -130,13 +131,13 @@ export PATH="<node 路径>:$JAVA_HOME/bin:$PATH"
 python tools/package-hap.py dist/watchcarcontrol.hap
 ```
 
-6. 安装到手表：`hdc install dist/watchcarcontrol.hap`，或在 DevEco 里 Run。手表端需打开开发者模式/USB 或无线调试。
+6. 安装到手表：把 HAP 拷到手机 `/sdcard/haps/`，用手机上的「应用调测助手」→ Lite Wearable → 应用管理 → 选择 HAP 安装（Lite Wearable 不支持 hdc 直连；详细步骤和给别人用的方法见 [docs/distribute-to-friends.md](docs/distribute-to-friends.md)）。
 
 > 为什么还要 `package-hap.py`：hvigor 在 Lite Wearable 下产出的是未签名 `entry-default-unsigned.bin`，且默认 `apiVersion` 偏高；脚本把 `config.json` 的 `apiVersion` 改成 18、再用 `hap-sign-tool.jar` 以调试证书签名封装成 HAP。
 
 ### 3. 第一次连接
 
-手机端打开 App → 保持屏幕亮着 → 手表打开「启源车控」→ 状态栏变绿「蓝牙已连接」即握手成功（`hello → hello-reply`）。首次可能需要在手机端同意蓝牙/附近设备权限。
+手机端打开 App → 保持屏幕亮着 → 手表打开「腕上车控」→ 状态栏变绿「蓝牙已连接」即握手成功（`hello → hello-reply`）。首次可能需要在手机端同意蓝牙/附近设备权限。
 
 ## 常见问题
 

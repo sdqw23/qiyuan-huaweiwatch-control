@@ -1,5 +1,5 @@
 <stack class="page">
-  <text class="title">启源车控</text>
+  <text class="title">腕上车控</text>
   <text class="clock">{{ clock }}</text>
 
   <text class="brand">{{ brandLine }}</text>
