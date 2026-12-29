@@ -1,0 +1,49 @@
+<stack class="page">
+  <text class="title">启源车控</text>
+  <text class="clock">{{ clock }}</text>
+
+  <text class="brand">{{ brandLine }}</text>
+  <div class="dot" style="background-color: {{ dotColor }};"></div>
+  <text class="conn">{{ connLine }}</text>
+
+  <image class="car" src="{{ carSrc }}"></image>
+
+  <text class="rangeNum">{{ rangeNum }}</text>
+  <text class="rangeUnit">km</text>
+  <text class="battery">{{ batteryLine }}</text>
+
+  <div class="barTrack"></div>
+  <div class="barFill" style="width: {{ barW }};"></div>
+
+  <div class="tile" style="left: {{ t1X }}; top: {{ t1Y }}; width: {{ t1W }}; height: {{ t1H }}; opacity: {{ t1Op }};" onclick="tap1">
+    <image class="ico" src="{{ t1Icon }}"></image>
+    <text class="tileTxt" style="width: {{ t1TW }};">{{ t1Label }}</text>
+  </div>
+  <div class="tile" style="left: {{ t2X }}; top: {{ t2Y }}; width: {{ t2W }}; height: {{ t2H }}; opacity: {{ t2Op }};" onclick="tap2">
+    <image class="ico" src="{{ t2Icon }}"></image>
+    <text class="tileTxt" style="width: {{ t2TW }};">{{ t2Label }}</text>
+  </div>
+  <div class="tile" style="left: {{ t3X }}; top: {{ t3Y }}; width: {{ t3W }}; height: {{ t3H }}; opacity: {{ t3Op }};" onclick="tap3">
+    <image class="ico" src="{{ t3Icon }}"></image>
+    <text class="tileTxt" style="width: {{ t3TW }};">{{ t3Label }}</text>
+  </div>
+  <div class="tile" style="left: {{ t4X }}; top: {{ t4Y }}; width: {{ t4W }}; height: {{ t4H }}; opacity: {{ t4Op }};" onclick="tap4">
+    <image class="ico" src="{{ t4Icon }}"></image>
+    <text class="tileTxt" style="width: {{ t4TW }};">{{ t4Label }}</text>
+  </div>
+  <div class="tile" style="left: {{ t5X }}; top: {{ t5Y }}; width: {{ t5W }}; height: {{ t5H }}; opacity: {{ t5Op }};" onclick="tap5">
+    <image class="ico" src="{{ t5Icon }}"></image>
+    <text class="tileTxt" style="width: {{ t5TW }};">{{ t5Label }}</text>
+  </div>
+
+  <div class="pill p1" style="top: {{ pillTop }};" onclick="doSync">
+    <image class="pico" src="/common/images/refresh.png"></image>
+    <text class="pillTxt">同步</text>
+  </div>
+  <div class="pill p2" style="top: {{ pillTop }};" onclick="doRefresh">
+    <image class="pico" src="/common/images/check.png"></image>
+    <text class="pillTxt">状态</text>
+  </div>
+
+  <text class="foot" style="top: {{ footTop }};">{{ st }}</text>
+</stack>

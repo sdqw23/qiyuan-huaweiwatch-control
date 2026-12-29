@@ -1,0 +1,42 @@
+# ---- 密钥/证书/签名（绝对不要提交）----
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+*.cer
+*.p7b
+*.csr
+tools/signing.properties
+signing.properties
+.local/
+.env
+.env.*
+
+# ---- 构建产物/临时文件 ----
+watch/entry/build/
+watch/entry/.preview/
+watch/entry/oh_modules/
+watch/.hvigor/
+watch/oh_modules/
+watch/build/
+watch/local.properties
+.sign-tmp/
+dist/
+*.hap
+*.app
+*.bin
+*.apk
+*.rpk
+*.apppack
+*.bak
+*.log
+
+# ---- IDE / 系统 ----
+.idea/
+.vscode/
+.hvigor/
+node_modules/
+.DS_Store
+Thumbs.db

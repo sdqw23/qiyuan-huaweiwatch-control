@@ -1,0 +1,172 @@
+.page {
+  width: 408px;
+  height: 480px;
+  background-color: #f7f8fc;
+}
+
+.title {
+  width: 124px;
+  height: 30px;
+  left: 96px;
+  top: 22px;
+  font-size: 22px;
+  color: #1b2432;
+  text-align: center;
+}
+
+.clock {
+  width: 80px;
+  height: 22px;
+  left: 228px;
+  top: 30px;
+  font-size: 13px;
+  color: #98a2b3;
+  text-align: left;
+}
+
+.brand {
+  width: 220px;
+  height: 26px;
+  left: 30px;
+  top: 64px;
+  font-size: 17px;
+  color: #1b2432;
+  text-align: left;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  left: 30px;
+  top: 102px;
+  border-radius: 5px;
+  background-color: #b3bcc9;
+}
+
+.conn {
+  width: 196px;
+  height: 22px;
+  left: 46px;
+  top: 96px;
+  font-size: 12px;
+  color: #7d8898;
+  text-align: left;
+}
+
+.car {
+  width: 148px;
+  height: 74px;
+  left: 236px;
+  top: 58px;
+}
+
+.rangeNum {
+  width: 130px;
+  height: 48px;
+  left: 30px;
+  top: 112px;
+  font-size: 40px;
+  color: #131b26;
+  text-align: left;
+}
+
+.rangeUnit {
+  width: 44px;
+  height: 24px;
+  left: 160px;
+  top: 136px;
+  font-size: 16px;
+  color: #1b2432;
+  text-align: left;
+}
+
+.battery {
+  width: 112px;
+  height: 22px;
+  left: 204px;
+  top: 134px;
+  font-size: 14px;
+  color: #18b877;
+  text-align: left;
+}
+
+.barTrack {
+  width: 348px;
+  height: 8px;
+  left: 30px;
+  top: 172px;
+  border-radius: 4px;
+  background-color: #e2e8f0;
+}
+
+.barFill {
+  width: 200px;
+  height: 8px;
+  left: 30px;
+  top: 172px;
+  border-radius: 4px;
+  background-color: #22c07a;
+}
+
+.tile {
+  width: 170px;
+  height: 60px;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 16px;
+}
+
+.ico {
+  width: 28px;
+  height: 28px;
+  margin-right: 8px;
+}
+
+.tileTxt {
+  width: 48px;
+  height: 28px;
+  font-size: 19px;
+  color: #263243;
+  text-align: left;
+}
+
+.pill {
+  width: 156px;
+  height: 44px;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-radius: 22px;
+  border-width: 2px;
+  border-color: #c7d0dc;
+  background-color: #ffffff;
+}
+
+.p1 { left: 34px; top: 338px; }
+.p2 { left: 218px; top: 338px; }
+
+.pico {
+  width: 22px;
+  height: 22px;
+  margin-right: 6px;
+}
+
+.pillTxt {
+  width: 40px;
+  height: 24px;
+  font-size: 16px;
+  color: #263243;
+  text-align: left;
+}
+
+.foot {
+  width: 380px;
+  height: 22px;
+  left: 14px;
+  top: 396px;
+  font-size: 12px;
+  color: #8a94a6;
+  text-align: center;
+}
