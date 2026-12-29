@@ -70,7 +70,7 @@ qiyuan-watch-control/
 
 ## 联系与借用测试
 
-- 作者邮箱：**2310578821 # qq.com**（把 # 换成 @ 就是邮箱，中间不要留空格）（GitHub 账号 [sdqw23](https://github.com/sdqw23)）
+- 作者邮箱：**2310578821 # qq.com**（把 # 换成 @ 就是邮箱，中间不要留空格）；GitHub 账号 [sdqw23](https://github.com/sdqw23)
 - 想试用但不想自己走华为开发者认证 + Wear Engine 审核的，把**手表 UDID** 发到上面的邮箱，我加白名单重签后把 APK + HAP 发给你；具体要提供什么、怎么拿 UDID 见 [docs/distribute-to-friends.md](docs/distribute-to-friends.md)。
 - 发现 bug、想加车型车图、或想一起改进，也欢迎直接发邮件或提 Issue。
 
